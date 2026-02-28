@@ -1,4 +1,4 @@
-# 🛒 Zepto-like Grocery Delivery Demo Application
+# Grocery Delivery Demo Application
 
 A comprehensive React + TypeScript grocery delivery application demonstrating **all major state management patterns** in a single, scalable project.
 
