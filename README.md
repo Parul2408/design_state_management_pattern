@@ -4,7 +4,7 @@ A comprehensive React + TypeScript grocery delivery application demonstrating **
 
 ## 🎯 Project Overview
 
-This project is a complete implementation of a Zepto-inspired grocery delivery app, designed to showcase different React state management approaches in real-world scenarios.
+This project is designed to showcase different React state management approaches in real-world scenarios.
 
 ## 🚀 Tech Stack
 
