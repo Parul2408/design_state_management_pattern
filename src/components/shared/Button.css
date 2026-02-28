@@ -1,0 +1,88 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+.button--small {
+  font-size: 0.875rem;
+  padding: 6px 14px;
+}
+
+.button--medium {
+  font-size: 1rem;
+  padding: 10px 20px;
+}
+
+.button--large {
+  font-size: 1.125rem;
+  padding: 14px 28px;
+}
+
+
+.button--default {
+  background: var(--card-bg, #f0f0f0);
+  color: var(--text-primary, #333);
+}
+
+.button--default:hover:not(:disabled) {
+  background: #e0e0e0;
+}
+
+
+.button--primary {
+  background: var(--primary-color, #4CAF50);
+  color: #fff;
+}
+
+.button--primary:hover:not(:disabled) {
+  background: var(--primary-hover, #388e3c);
+  color: #fff;
+}
+
+
+.button--danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.button--danger:hover:not(:disabled) {
+  background: #c0392b;
+}
+
+
+.button--outlined {
+  background: transparent;
+  color: var(--primary-color, #4CAF50);
+  border: 1.5px solid var(--primary-color, #4CAF50);
+}
+
+.button--outlined:hover:not(:disabled) {
+  background: var(--primary-color, #4CAF50);
+  color: #fff;
+}
+
+
+.button--link {
+  background: transparent;
+  color: var(--primary-color, #4CAF50);
+  padding: 0;
+  border: none;
+}
+
+.button--link:hover:not(:disabled) {
+  text-decoration: underline;
+  color: var(--primary-hover, #388e3c);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

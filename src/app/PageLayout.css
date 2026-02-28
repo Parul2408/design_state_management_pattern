@@ -1,0 +1,14 @@
+.page-layout {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: calc(100vh - 140px);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .page-layout {
+    padding: 16px;
+  }
+}
